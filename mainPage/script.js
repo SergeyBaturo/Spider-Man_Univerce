@@ -1,11 +1,17 @@
 const slides = document.querySelector('.slides');
 
+console.log(slides);
+
  const slideCount = document.querySelectorAll('.slide').length;
 
-const prevButton = document.querySelector('.prev');
-const nextButton = document.querySelector('.next');
+ console.log(slideCount);
 
+const prevButton = document.querySelector('.prev');
+console.log(prevButton);
+const nextButton = document.querySelector('.next');
+console.log(nextButton);
 const slider = document.querySelector('.slider');
+console.log(slider);
 
 let currentIndex = 0;
 let autoPlayInterval;
