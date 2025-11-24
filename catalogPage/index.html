@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spider-Man Univerce Catalog Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="../mainPage/" class="logo">Spider-Man Universe</a>
+        <nav class="nav">
+            <a href="../mainPage/index.html">Главная</a>
+            <a href="../infoPage/">Персонаж</a>
+            <a href="../galleryPage/index.html">Галерея</a>
+            <a href="../catalogPage/index.html">Товары</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="catalog-content" class="content-section full-merch-catalog">
+            <div class="container">
+                <h2>🛒 Официальный Мерч для Настоящих Фанов</h2>
+                <p class="catalog-lead-text">
+                    Расширенная коллекция фигурок, одежды, комиксов и аксессуаров по мотивам любимой вселенной.
+                </p>
+
+                <div class="filter-bar">
+                    <select class="filter-select" id="categoryFilter">
+                        <option value="Все">Все категории</option>
+                        <option value="Фигурки">Фигурки</option>
+                        <option value="Одежда">Одежда</option>
+                        <option value="Комиксы">Комиксы</option>
+                    </select>
+                    <select class="filter-select" id="sortSelect">
+                        <option value="Популярность">Сортировать по популярности</option>
+                        <option value="Сначала дешевые">Сначала дешевые</option>
+                        <option value="Сначала дорогие">Сначала дорогие</option>
+                    </select>
+                </div>
+                
+                <div class="product-grid-full">
+                    
+                    <div class="product-card full-card" data-category="Фигурки" data-price="4990">
+                        <img src="../images/Spider-Man-2-Slide1.webp" alt="">
+                        <h3>Фигурка Майлза Моралеса</h3>
+                        <p class="description">Высокодетализированная коллекционная фигурка Miles Morales (высота 30 см).</p>
+                        <span class="price">4990 ₽</span>
+                        <a href="#" class="button primary-button small-button">Купить сейчас</a>
+                    </div>
+                    
+                    <div class="product-card full-card" data-category="Одежда" data-price="6500">
+                        <img src="../images/Spider-Man-2-Slide1.webp" alt="">
+                        <h3>Худи с Маской Паука</h3>
+                        <p class="description">Теплое худи с фирменным логотипом. 80% хлопок, премиум-качество.</p>
+                        <span class="price">6500 ₽</span>
+                        <a href="#" class="button primary-button small-button">Купить сейчас</a>
+                    </div>
+                    
+                    <div class="product-card full-card" data-category="Комиксы" data-price="1800">
+                        <img src="../images/Spider-Man-2-Slide1.webp" alt="">
+                        <h3>Комикс "Ultimate Spider-Man"</h3>
+                        <p class="description">Первый том легендарной серии. Твердый переплет, 300 страниц.</p>
+                        <span class="price">1800 ₽</span>
+                        <a href="#" class="button primary-button small-button">Купить сейчас</a>
+                    </div>
+
+                    <div class="product-card full-card" data-category="Все" data-price="3900">
+                        <img src="../images/Spider-Man-2-Slide1.webp" alt="">
+                        <h3>Рюкзак "Веном"</h3>
+                        <p class="description">Эргономичный рюкзак с уникальным дизайном Венома. Отлично подходит для школы или города.</p>
+                        <span class="price">3900 ₽</span>
+                        <a href="#" class="button primary-button small-button">Купить сейчас</a>
+                    </div>
+                    
+                    <div class="product-card full-card" data-category="Все" data-price="2200">
+                        <img src="../images/Spider-Man-2-Slide1.webp" alt="">
+                        <h3>Рабочий Веб-шутер (реплика)</h3>
+                        <p class="description">Игрушечная реплика веб-шутера с двумя баллонами "паутины".</p>
+                        <span class="price">2200 ₽</span>
+                        <a href="#" class="button primary-button small-button">Купить сейчас</a>
+                    </div>
+                    
+                    <div class="product-card full-card" data-category="Все" data-price="12500">
+                        <img src="../images/Spider-Man-2-Slide1.webp" alt="">
+                        <h3>Коллекционное Издание PS5</h3>
+                        <p class="description">Игра Marvel's Spider-Man 2, стилбук и эксклюзивная статуэтка.</p>
+                        <span class="price">12500 ₽</span>
+                        <a href="#" class="button primary-button small-button">Купить сейчас</a>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Spider-man Univerce. Все права защищены.</p>
+            <div class="contacts">
+                <p>Контакты:</p>
+                <a href="mailto:info@spidermanuniverse.ru">info@spidermanuniverse.ru</a>
+                <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

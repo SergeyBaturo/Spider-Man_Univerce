@@ -1,0 +1,246 @@
+@import url(https://fonts.googleapis.com/css?family=Montserrat:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat";
+  line-height: 1.6;
+  color: #cccccc;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 50px 20px;
+}
+
+body {
+  background-color: #1a1a1a;
+}
+
+h1, h2, h3 {
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+a {
+  color: #e62117;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+a:hover {
+  color: rgb(236.2727272727, 75.8695652174, 67.7272727273);
+}
+
+header {
+  background-color: rgba(26, 26, 26, 0.95);
+  padding: 20px 50px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 3px solid #e62117;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+header .logo {
+  font-weight: 900;
+  font-size: 1.8rem;
+  color: #e62117;
+  letter-spacing: 2px;
+  text-shadow: 3px 3px 10px rgba(0, 118, 200, 0.7);
+}
+header .nav a {
+  margin-left: 25px;
+  font-weight: 600;
+  color: #ffffff;
+}
+header .nav a:hover {
+  color: #e62117;
+}
+
+.content-section {
+  padding: 80px 0;
+}
+
+.intro-history {
+  background-color: rgb(33.65, 33.65, 33.65);
+}
+.intro-history h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #e62117;
+}
+.intro-history .lead-text {
+  font-size: 1.2rem;
+  font-weight: 400;
+  text-align: center;
+  margin-bottom: 50px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  color: #ffffff;
+}
+
+.timeline-block {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 60px;
+  padding: 20px;
+  border-left: 5px solid #0076c8;
+}
+.timeline-block img {
+  flex: 0 0 350px;
+  height: 250px;
+  background-color: #0076c8;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+.timeline-block .timeline-text {
+  flex: 1;
+}
+.timeline-block .timeline-text h3 {
+  color: #e62117;
+  border-bottom: 2px solid rgba(230, 33, 23, 0.3);
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+.timeline-block.reverse {
+  flex-direction: row-reverse;
+  border-left: none;
+  border-right: 5px solid #0076c8;
+}
+
+.abilities-block {
+  margin-top: 50px;
+  padding: 30px;
+  background-color: #1a1a1a;
+  border: 1px solid rgba(0, 118, 200, 0.5);
+  border-radius: 10px;
+}
+.abilities-block h3 {
+  color: #0076c8;
+}
+.abilities-block ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+.abilities-block ul li {
+  padding: 10px 0;
+  border-bottom: 1px dashed rgba(204, 204, 204, 0.1);
+  font-size: 1.1rem;
+}
+.abilities-block ul li:last-child {
+  border-bottom: none;
+}
+.abilities-block ul li strong {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.villains-section {
+  background-color: #1a1a1a;
+  text-align: center;
+  padding: 0 0;
+}
+.villains-section h2 {
+  color: #ffffff;
+}
+.villains-section .villain-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+.villains-section .villain-card {
+  background-color: rgb(38.75, 38.75, 38.75);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s, border-color 0.2s;
+  border: 2px solid transparent;
+}
+.villains-section .villain-card:hover {
+  transform: scale(1.03);
+  border-color: #e62117;
+}
+.villains-section .villain-card h3 {
+  color: #e62117;
+  font-size: 1.3rem;
+}
+.villains-section .villain-card p {
+  font-size: 0.95rem;
+}
+.villains-section .villain-card img {
+  width: 100%;
+  height: 150px;
+  margin-bottom: 15px;
+  background-color: #e62117;
+  border-radius: 5px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.footer {
+  background-color: #1a1a1a;
+  padding: 30px 0;
+  border-top: 3px solid #0076c8;
+}
+.footer .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+  padding: 0 0;
+}
+.footer .contacts {
+  display: flex;
+  gap: 20px;
+}
+.footer .contacts p {
+  margin: 0;
+}
+.footer .contacts a {
+  color: #cccccc;
+}
+.footer .contacts a:hover {
+  color: #0076c8;
+}
+
+main .container {
+  background-color: #1a1a1a;
+}
+
+@media (max-width: 900px) {
+  .timeline-block {
+    flex-direction: column !important;
+    text-align: center;
+    border-left: none;
+    border-right: none;
+    border-bottom: 5px solid #0076c8;
+  }
+  .timeline-block,
+  .timeline-block,
+  .timeline-block {
+    width: 100%;
+    max-width: 400px;
+    flex: auto;
+  }
+}/*# sourceMappingURL=style.css.map */

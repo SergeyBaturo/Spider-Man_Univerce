@@ -1,61 +1,124 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Spider-Man Univercity Main Page</title>
-    <link rel="icon" href="../images/logo.png">
+    <title>Вселенная Человека-Паука</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <a href="index.html" class="logo">Spider-Man Universe</a>
-        <ul>
-            <li><a href="index.html">Главная</a></li>
-            <li><a href="#">Галлерея</a></li>
-            <li><a href="#">Информация о герое</a></li>
-            <li><a href="#">Контакты</a></li>
-        </ul>
+
+    <header class="header">
+        <h1 class="logo">Spider-man Univerce</h1>
+        <nav class="nav">
+            <a href="index.html">Главная</a>
+            <a href="../infoPage/index.html">Персонаж</a>
+            <a href="../galleryPage/index.html">Галерея</a>
+            <a href="../catalogPage/index.html">Товары</a>
+        </nav>
     </header>
+
     <main>
-        <div class="slider">
-            <div class="slides">
-                <div class="slide">
-                    <img src="../images/Spider-Man-2-Slide1.webp">
-                    <div class="caption firstCaption">
-                        <h1>Spider-Man 2</h1>
-                        <p>Стала первой игрой про человека паука в которой можно переключаться между персонажами.</p>
+        <section id="hero" class="hero">
+            <div class="slider">
+                <div class="slides">
+                    <div class="slide">
+                        <img src="../images/Spider-Man-2-Slide1.webp">
+                        <div class="caption firstCaption">
+                            <h1>Spider-Man 2</h1>
+                            <p>Стала первой игрой про человека паука в которой можно переключаться между персонажами.</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="../images/Spider-Man-Game-Slide2.webp">
+                        <div class="caption secondCaption">
+                            <h1>Marvel's Spider-Man</h1>
+                            <p>Стала самой популрной игрой про человека паука. Было продано 22.68 миллиона копий по данным собранным до мая 2024 года.</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="../images/Spider-Man-Throw_The_Univerce-Slide3.webp">
+                        <div class="caption thirdCaption">
+                            <h1>Человек паук сквозь вселенные</h1>
+                            <p>Собрал в прокате более 375,6 миллиона долларов США</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="../images/Spider-Man-Across_The_Spider_Univerce-Slide4.webp">
+                        <div class="caption fourCaption">
+                            <h1>Человек паук паутина вселенных</h1>
+                            <p>Часто называют «Лучшим продолжением» и более захватывающим, зрелищным и глубоким с точки зрения персонажей. Не зря он собрал 690,8 миллиона долларов США в прокате</p>
+                        </div>
                     </div>
                 </div>
-                <div class="slide">
-                    <img src="../images/Spider-Man-Game-Slide2.webp">
-                    <div class="caption secondCaption">
-                        <h1>Marvel's Spider-Man</h1>
-                        <p>Стала самой популрной игрой про человека паука. Было продано 22.68 миллиона копий по данным собранным до мая 2024 года.</p>
-                    </div>
-                </div>
-                <div class="slide">
-                    <img src="../images/Spider-Man-Throw_The_Univerce-Slide3.webp">
-                    <div class="caption thirdCaption">
-                        <h1>Человек паук сквозь вселенные</h1>
-                        <p>Собрал в прокате более 375,6 миллиона долларов США</p>
-                    </div>
-                </div>
-                <div class="slide">
-                    <img src="../images/Spider-Man-Across_The_Spider_Univerce-Slide4.webp">
-                    <div class="caption fourCaption">
-                        <h1>Человек паук паутина вселенных</h1>
-                        <p>Часто называют «Лучшим продолжением» и более захватывающим, зрелищным и глубоким с точки зрения персонажей. Не зря он собрал 690,8 миллиона долларов США в прокате</p>
+                <button class="prev">&#10094;</button>
+                <button class="next">&#10095;</button>
+            </div>
+        </section>
+
+        <section id="character" class="character-info">
+            <div class="container">
+                <div class="info-block">
+                    <div class="text-content">
+                        <h2>Питер Паркер: Ваш Дружелюбный Сосед</h2>
+                        <p>После укуса радиоактивного паука, обычный школьник Питер Паркер получил невероятные способности: паучье чутьё, суперсилу и способность прилипать к стенам. Он научился использовать свой дар, чтобы защищать Нью-Йорк, следуя девизу: "С великой силой приходит и великая ответственность."</p>
+                        <a href="../infoPage/index.html" class="button primary-button">Полная История</a>
                     </div>
                 </div>
             </div>
-            <button class="prev">&#10094;</button>
-            <button class="next">&#10095;</button>
-        </div>
+        </section>
+
+        <section id="gallery" class="gallery">
+            <div class="container">
+                <h2>Мгновения из Жизни Паука</h2>
+                <div class="gallery-grid">
+                    <div class="item"><img src="../images/Spider-Man-2-Slide1.webp" alt=""></div>
+                    <div class="item"><img src="../images/Spider-Man-Across_The_Spider_Univerce-Slide4.webp" alt=""></div>
+                    <div class="item"><img src="../images/Spider-Man-Game-Slide2.webp" alt=""></div>
+                    <div class="item"><img src="../images/Spider-Man-Throw_The_Univerce-Slide3.webp" alt=""></div>
+                </div>
+                <a href="../galleryPage/index.html" class="button secondary-button">Смотреть Всю Галерею</a>
+            </div>
+        </section>
+
+        <section id="merch" class="merch-catalog">
+            <div class="container">
+                <h2>Фан-Мерч для Настоящих Героев</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="../images/funko.webp" alt="">
+                        <h3>Фигурка Funko Pop</h3>
+                        <p>Коллекционная фигурка, высота 10 см.</p>
+                        <span class="price">1500 ₽</span>
+                        <a href="#" class="button small-button">Купить</a>
+                    </div>
+                    <div class="product-card">
+                        <img src="../images/shirt.png" alt="">
+                        <h3>Футболка с Логотипом</h3>
+                        <p>Хлопок, все размеры в наличии.</p>
+                        <span class="price">2500 ₽</span>
+                        <a href="#" class="button small-button">Купить</a>
+                    </div>
+                    <div class="product-card">
+                        <img src="../images/komix.png" alt="">
+                        <h3>Комикс "Возвращение"</h3>
+                        <p>Первый выпуск новой серии.</p>
+                        <span class="price">800 ₽</span>
+                        <a href="#" class="button small-button">Купить</a>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
-    <footer>
-        <div class="constainer">
-            <a href="#"><img class="logo-footer" src="#" alt="spider-man head"></a>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Spider-man Univerce. Все права защищены.</p>
+            <div class="contacts">
+                <p>Контакты:</p>
+                <a href="mailto:info@spidermanuniverse.ru">info@spidermanuniverse.ru</a>
+                <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+            </div>
         </div>
     </footer>
 
