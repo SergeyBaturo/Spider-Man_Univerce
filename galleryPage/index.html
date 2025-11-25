@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Spider-Man Univerce Gallery Page</title>
+    <link rel="icon" href="../images/logo.png">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -26,30 +27,30 @@
                 </p>
 
                 <div class="filter-controls">
-                    <button class="button small-button active">Все</button>
-                    <button class="button small-button">Комиксы</button>
-                    <button class="button small-button">Фильмы</button>
-                    <button class="button small-button">Арт</button>
+                    <button class="button small-button active" data-filter="all">Все</button>
+                    <button class="button small-button" data-filter="comics">Комиксы</button>
+                    <button class="button small-button" data-filter="movies">Фильмы</button>
+                    <button class="button small-button" data-filter="art">Арт</button>
                 </div>
                 
                 <div class="gallery-grid-full">
-                    <div class="gallery-item" data-category="comics"></div>
-                    <div class="gallery-item" data-category="art"></div>
-                    <div class="gallery-item" data-category="movies"></div>
+                    <div class="gallery-item" data-category="comics"><img src="../images/comix1.webp" alt=""></div>
+                    <div class="gallery-item" data-category="art"><img src="../images/art1.webp" alt=""></div>
+                    <div class="gallery-item" data-category="movies"><img src="../images/death.png" alt=""></div>
+                    <div class="gallery-item" data-category="art"><img src="../images/art3.webp" alt=""></div>
                     
-                    <div class="gallery-item large-item" data-category="movies"></div>
-                    <div class="gallery-item" data-category="comics"></div>
+                    <div class="gallery-item large-item" data-category="movies"><img src="../images/spider-bite.png" alt=""></div>
+                    <div class="gallery-item" data-category="comics"><img src="../images/comix3.webp" alt=""></div>
                     
-                    <div class="gallery-item" data-category="art"></div>
-                    <div class="gallery-item" data-category="comics"></div>
-                    <div class="gallery-item" data-category="movies"></div>
+                    <div class="gallery-item" data-category="art"><img src="../images/art2.webp" alt=""></div>
+                    <div class="gallery-item" data-category="comics"><img src="../images/comix4.webp" alt=""></div>
+                    <div class="gallery-item" data-category="movies"><img src="../images/Doc_Oc.webp" alt=""></div>
+                    <div class="gallery-item" data-category="movies"><img src="../images/venom-movie.webp" alt=""></div>
                     
-                    <div class="gallery-item" data-category="art"></div>
-                    <div class="gallery-item large-item" data-category="comics"></div>
-                    
-                    <div class="gallery-item" data-category="movies"></div>
-                    <div class="gallery-item" data-category="comics"></div>
-                    <div class="gallery-item" data-category="art"></div>
+                    <div class="gallery-item" data-category="art"><img src="../images/art4.webp" alt=""></div>
+                    <div class="gallery-item large-item" data-category="comics"><img src="../images/comix2.webp" alt=""></div>
+                    <div class="gallery-item" data-category="movies"><img src="../images/Spider-Man-Throw_The_Univerce-Slide3.webp" alt=""></div>
+                    <div class="gallery-item" data-category="comics"><img src="../images/comix5.webp" alt=""></div>
                     
                 </div>
             </div>
@@ -67,5 +68,6 @@
         </div>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>

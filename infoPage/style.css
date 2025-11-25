@@ -106,7 +106,7 @@ header .nav a:hover {
 }
 .timeline-block img {
   flex: 0 0 350px;
-  height: 250px;
+  height: auto;
   background-color: #0076c8;
   border-radius: 8px;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);

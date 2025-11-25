@@ -111,7 +111,7 @@ header {
 
     img {
         flex: 0 0 350px;
-        height: 250px;
+        height: auto;
         background-color: $color-secondary;
         border-radius: 8px;
         box-shadow: $shadow-card;
